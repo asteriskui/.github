@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in Asterisk UI does not work as documented.
+labels: [bug]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      description: Which component or package is affected?
+      placeholder: Select, @asterisk-ui/cli, …
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: The smallest Astro snippet, or a link to a repository, that shows the problem.
+      render: astro
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Asterisk UI, Astro, browser, and operating system.
+      placeholder: '@asterisk-ui/core 1.2.0, Astro 7.4, Chrome 142, macOS 15'
+    validations:
+      required: true
